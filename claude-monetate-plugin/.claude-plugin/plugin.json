@@ -1,0 +1,37 @@
+{
+  "name": "claude-monetate-plugin",
+  "description": "Monetate Engine API and JavaScript integration expert agents and skills for personalization development",
+  "version": "1.0.0",
+  "author": {
+    "name": "Pavlo Boiko"
+  },
+  "agents": [
+    {
+      "name": "engine-api-expert",
+      "description": "Expert in Monetate Engine API for server-side and headless personalization",
+      "$ref": "../agents/engine-api-expert.md"
+    },
+    {
+      "name": "js-integration-expert",
+      "description": "Expert in Monetate JavaScript API tracking and custom actions",
+      "$ref": "../agents/js-integration-expert.md"
+    }
+  ],
+  "skills": [
+    {
+      "name": "monetate-engine",
+      "description": "Build Monetate Engine API requests",
+      "$ref": "../skills/engine-request.md"
+    },
+    {
+      "name": "monetate-tracking",
+      "description": "Generate Monetate JavaScript tracking code",
+      "$ref": "../skills/js-tracking.md"
+    },
+    {
+      "name": "monetate-action",
+      "description": "Create custom JavaScript actions for Monetate",
+      "$ref": "../skills/custom-action.md"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "pavlo-claude-utils-plugin",
+  "owner": {
+    "name": "Pavlo Boiko"
+  },
+  "plugins": [
+    {
+      "name": "claude-fe-plugin",
+      "source": "./claude-fe-plugin",
+      "description": "TypeScript and React expert agents for front-end development",
+      "version": "1.0.0",
+      "author": {
+        "name": "Pavlo Boiko"
+      }
+    },
+    {
+      "name": "claude-monetate-plugin",
+      "source": "./claude-monetate-plugin",
+      "description": "Monetate Engine API and JavaScript integration for personalization",
+      "version": "1.0.0",
+      "author": {
+        "name": "Pavlo Boiko"
+      }
+    }
+  ]
+}

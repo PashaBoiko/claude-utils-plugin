@@ -1,0 +1,25 @@
+{
+  "hooks": [
+    {
+      "event": "afterWrite",
+      "pattern": "**/*.{ts,tsx}",
+      "command": "npx eslint --fix ${file}",
+      "description": "Auto-fix ESLint issues after writing TypeScript files",
+      "optional": true
+    },
+    {
+      "event": "afterWrite",
+      "pattern": "**/*.{ts,tsx,js,jsx,css,json}",
+      "command": "npx prettier --write ${file}",
+      "description": "Format file with Prettier after writing",
+      "optional": true
+    },
+    {
+      "event": "afterEdit",
+      "pattern": "**/*.{ts,tsx}",
+      "command": "npx tsc --noEmit ${file}",
+      "description": "Type-check TypeScript files after editing",
+      "optional": true
+    }
+  ]
+}

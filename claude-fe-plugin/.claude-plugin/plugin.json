@@ -1,0 +1,39 @@
+{
+  "name": "claude-fe-plugin",
+  "description": "Agents, skills, and utilities for front-end development with React and TypeScript",
+  "version": "1.0.0",
+  "author": {
+    "name": "Pavlo Boiko"
+  },
+  "agents": [
+    {
+      "$ref": "../agents/typescript-expert.md"
+    },
+    {
+      "$ref": "../agents/react-expert.md"
+    }
+  ],
+  "skills": [
+    {
+      "name": "component",
+      "description": "Generate a React component with TypeScript",
+      "$ref": "../skills/component.md"
+    },
+    {
+      "name": "hook",
+      "description": "Generate a custom React hook",
+      "$ref": "../skills/hook.md"
+    },
+    {
+      "name": "test",
+      "description": "Generate unit tests with React Testing Library",
+      "$ref": "../skills/test.md"
+    }
+  ],
+  "hooks": {
+    "$ref": "../hooks.json"
+  },
+  "lsp": {
+    "$ref": "../.lsp.json"
+  }
+}
